@@ -64,13 +64,6 @@ The production work that pays the bills lives in client accounts and private rep
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=razi03&show_icons=true&hide_border=true&bg_color=0E1117&title_color=2563EB&icon_color=2563EB&text_color=c9d1d9">
-  <img src="https://github-readme-stats.vercel.app/api?username=razi03&show_icons=true&hide_border=true&title_color=2563EB&icon_color=2563EB" alt="GitHub stats"/>
-</picture>
-
-<br/><br/>
-
 **Islamabad, Pakistan · working US business hours · open to AI engineering and automation roles**
 
 </div>
